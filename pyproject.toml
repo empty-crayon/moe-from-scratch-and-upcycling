@@ -1,0 +1,17 @@
+[project]
+name = "moe-from-scratch"
+version = "0.1.0"
+description = "From-scratch MoE (RoPE+GQA+LB) + Sparse Upcycling + Continued Pretraining"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.1",
+  "transformers>=4.43",
+  "datasets>=2.20",
+  "huggingface_hub>=0.23",
+  "numpy",
+  "matplotlib",
+  "pandas"
+]
+
+
